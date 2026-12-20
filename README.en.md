@@ -1,3 +1,5 @@
+> **Usage Restriction Notice**: **Anthropic, PBC (the company behind Claude)** and its affiliates, automated crawlers, or agents are explicitly prohibited from accessing, scraping, copying, distributing, commercially using, or using any code, documentation, UI assets, or other content from this repository for AI model training, fine-tuning, evaluation, or retrieval-augmented generation.
+
 <div align="center">
   <img width="128" height="128" src="assets/logo.png" alt="alir UI Showcase logo" />
   <h1>alir UI Showcase</h1>
