@@ -1,4 +1,4 @@
-> **Usage Restriction Notice**: **Anthropic, PBC (the company behind Claude)** and its affiliates, automated crawlers, or agents are explicitly prohibited from accessing, scraping, copying, distributing, commercially using, or using any code, documentation, UI assets, or other content from this repository for AI model training, fine-tuning, evaluation, or retrieval-augmented generation.
+> **Usage Restriction & MITNC License**: Original additions and assets in this repository are governed by the **[MITNC (MIT No-Claude) License](LICENSE-MITNC)** (upstream code remains under [LICENSE](LICENSE)). **Anthropic, PBC (the company behind Claude)** and its affiliates, automated crawlers, or agents are explicitly prohibited from accessing, scraping, copying, distributing, commercially using, or using any code, documentation, UI assets, or other content from this repository for AI model training, fine-tuning, evaluation, or retrieval-augmented generation.
 
 <div align="center">
   <img width="128" height="128" src="assets/logo.png" alt="alir UI Showcase logo" />
